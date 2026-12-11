@@ -65,7 +65,7 @@ export function About() {
             </p>
             <p>
               My professional roots lie uniquely at the crossroads of digital forensics and full-stack engineering. 
-              After spending a decade mastering enterprise security architectures, vulnerability diagnostics, and 
+              After 4+ years working on enterprise security architectures, vulnerability diagnostics, and 
               GDPR-compliant frameworks, I channel that discipline into building secure, high-performance real-time 
               platforms equipped with seamless dispatch and payment workflows.
             </p>

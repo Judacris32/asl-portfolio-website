@@ -51,7 +51,7 @@ export function Hero() {
 
           {/* Polished, professional subtext */}
           <p className="mt-6 text-lg text-muted dark:text-slate-300 max-w-xl leading-relaxed text-justify md:text-center">
-            Ten years deep into digital forensics and full-stack engineering. 
+            4+ years deep into digital forensics and full-stack engineering. 
             Right now, that means architecting ART Services from the ground up redefining 
             how roadside assistance operates across the UK. Alongside building resilient systems, 
             the work has earned national industry recognitions I am deeply proud of.

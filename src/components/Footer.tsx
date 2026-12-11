@@ -93,19 +93,23 @@ export function Footer() {
                 />
               </a>
               <a
-                href="https://www.linkedin.com/in/adebowaleslipede/"
+                href="https://github.com/Debzy1985/DV-CODE-ARTServices"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LinkedIn"
+                aria-label="GitHub"
                 className="h-10 w-10 flex items-center justify-center rounded-xl border border-hairline dark:border-midnight-hairline bg-white/60 dark:bg-midnight-surface/60 hover:border-emerald-600/40 dark:hover:border-emerald-500/40 transition-colors shadow-2xs overflow-hidden"
               >
-                <Image
-                  src="/icons/social/github.png"
-                  alt="GitHub"
-                  width={20}
-                  height={20}
-                  className="object-contain"
-                />
+                {/* GitHub's mark is black-on-transparent — a white chip keeps
+                    it visible in dark mode instead of vanishing into the bg. */}
+                <span className="h-full w-full flex items-center justify-center bg-white rounded-xl">
+                  <Image
+                    src="/icons/social/github.png"
+                    alt="GitHub"
+                    width={18}
+                    height={18}
+                    className="object-contain"
+                  />
+                </span>
               </a>
             </div>
             <div className="pt-2">
@@ -122,7 +126,17 @@ export function Footer() {
       <div className="border-t border-hairline dark:border-midnight-hairline bg-white/40 dark:bg-midnight-surface/20">
         <div className="max-w-content mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted dark:text-slate-500">
           <p>© {new Date().getFullYear()} Adebowale Samuel Lipede. All rights reserved.</p>
-          <p>Designed &amp; Developed with Next.js &amp; Tailwind CSS</p>
+          <p>
+            Site by{" "}
+            <a
+              href="https://jaydevstack.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-emerald-700 dark:text-emerald-400 hover:underline underline-offset-4"
+            >
+              JayDev Stack
+            </a>
+          </p>
         </div>
       </div>
     </footer>

@@ -36,7 +36,7 @@ export function AboutPreview() {
             About
           </p>
           <h2 className="font-display font-bold text-3xl md:text-4xl mt-3 text-ink dark:text-white leading-tight">
-            Ten years across digital forensics and full-stack engineering
+            4+ years across digital forensics and full-stack engineering
           </h2>
           <p className="mt-4 text-muted dark:text-slate-400 leading-relaxed max-w-xl">
             Founder &amp; Technical Architect at ART Services LTD, with a
